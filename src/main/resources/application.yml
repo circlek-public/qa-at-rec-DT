@@ -1,0 +1,7 @@
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.web: DEBUG
+
+urls:
+  placeholder: "https://jsonplaceholder.typicode.com/"
