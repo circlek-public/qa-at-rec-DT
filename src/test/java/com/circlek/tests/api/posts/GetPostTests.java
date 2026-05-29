@@ -31,7 +31,8 @@ class GetPostTests extends IntegrationTests {
 						() -> assertNotNull(posts.getFirst().getTitle(), "Title should not be null"),
 						() -> assertFalse(posts.getFirst().getTitle().isBlank(), "Title should not be blank"),
 						() -> assertNotNull(posts.getFirst().getBody(), "Body should not be null"),
-						() -> assertFalse(posts.getFirst().getBody().isBlank(), "Body should not be blank")
+						() -> assertFalse(posts.getFirst().getBody().isBlank(), "Body should not be blank"),
+						() -> assertEquals(100, posts.size(), "Should return 100 posts")
 				)
 		);
 	}
